@@ -1,50 +1,50 @@
 {
- "generated_at": "2026-11-13T15:03:27+00:00",
- "desde": "2026-11-13",
- "hasta": "2026-11-22",
+ "generated_at": "2026-11-20T15:04:25+00:00",
+ "desde": "2026-11-20",
+ "hasta": "2026-11-29",
  "model": "claude-sonnet-5-5",
  "semana": [
   {
-   "id": "498eefe37033d882",
-   "por_que": "Abhijit Banerjee, premio Nobel de Economía junto a Esther Duflo, da una conferencia magistral sobre la pobreza el lunes 16. Una sola sesión."
+   "id": "455adf36e4323432",
+   "por_que": "Debate el lunes 23 sobre si los jóvenes viven peor que sus mayores, con Miguel Almunia, Almudena Moreno Mínguez, Alejandra Herranz y Antonio San José."
   },
   {
-   "id": "49a8f645d395788e",
-   "por_que": "El pan nuestro de cada día, de King Vidor (1934), sobre una pareja que monta una granja cooperativa en plena Depresión. La presenta Manuel Hidalgo; solo el viernes 13 y el sábado 14."
+   "id": "afefb8fb15f3d97c",
+   "por_que": "El jueves 26, cuatro voces (Rafael Doménech, Lara Lázaro, Nemesio Fernández-Cuesta, Gloria Lomana) discuten cómo se combinan medio ambiente y prosperidad en las decisiones que vienen."
   },
   {
-   "id": "a92087f32b5c9448",
-   "por_que": "Documental de investigación sobre la historia oculta de la inteligencia artificial, dentro de Rizoma. Un único pase en la Cineteca, el martes 17."
+   "id": "f0e67217b17a86ee",
+   "por_que": "La banda madrileña toca solo una vez en 2026, el viernes 20. Si no vas, no hay otra ocasión este año."
   },
   {
-   "id": "2b706a03dcd36aba",
-   "por_que": "Ana Palacio y Daniel Gascón dialogan sobre la brecha entre la generación del 68 y los millennials ante un mundo dislocado. Solo el miércoles 18."
+   "id": "68594228aad72291",
+   "por_que": "Matinal del sábado 21: minuscule 605 presenta en directo su sexto disco, Overtone Reverie, en un formato de sala poco habitual."
   },
   {
-   "id": "27b863995930c529",
-   "por_que": "La familia Moreno fotografió durante décadas obras de arte para museos y estudios. Última semana: cierra el domingo 22."
+   "id": "59da7edcd3b11285",
+   "por_que": "Una sola sesión, el miércoles 25, de Cold War, el blanco y negro de Pawel Pawlikowski sobre una pareja rota entre el Este y París."
   },
   {
-   "id": "574af8adbef258ea",
-   "por_que": "Love Of Lesbian, grupo de indie-pop español de largo recorrido, toca en La Riviera el sábado 14. Puertas a las 19:30 y concierto a las 21:00."
+   "id": "52dcda8eece740fe",
+   "por_que": "Estreno en La Abadía el viernes 27 de la obra de Eugene O'Neill sobre una familia que se desgarra en una sola jornada."
   },
   {
-   "id": "9fbb60fec67bd3bd",
-   "por_que": "Charla sobre el «bronatalismo» y la tecnología reproductiva en el entorno de Silicon Valley, con la demografía y la natalidad de fondo. Una sola sesión, el domingo 22."
+   "id": "533c391a8a8aac41",
+   "por_que": "Cuelgan obra de Millares, el pintor canario de arpilleras rasgadas y cosidas, junto a Rivera y Solano. Cierra el domingo 29."
   }
  ],
  "ninos": [
   {
    "id": "3d7e119f5838d544",
-   "por_que": "Kenny Scharf pinta con color fluorescente y personajes de dibujos animados deformados. Pop art de mirar con calma, que les entra por los ojos."
+   "por_que": "Kenny Scharf pinta con colores fluorescentes y personajes de dibujos animados, salido del Nueva York de los ochenta. Pura imagen, sin necesidad de leer."
   },
   {
    "id": "a4a324c3574f5851",
-   "por_que": "Jessica Stockholder construye instalaciones de gran escala con objetos cotidianos y color a lo bruto. Es un espacio para recorrer, sin texto que leer."
+   "por_que": "Jessica Stockholder mezcla pintura, objetos y color hasta convertir la sala en una instalación de gran escala. Para recorrerla y mirar con calma."
   },
   {
-   "id": "e9e1c7652cc5d24d",
-   "por_que": "Festival de cine para niñas y niños con proyecciones-concierto los domingos 15 y 22. Cine con música en directo, hecho para su edad."
+   "id": "c0c9e3daba7c896a",
+   "por_que": "Dos hermanas conocen a un espíritu del bosque en la película de Hayao Miyazaki. Doblada al español y de ritmo tranquilo, sin sustos."
   }
  ]
 }
