@@ -1,54 +1,54 @@
 {
- "generated_at": "2026-11-27T15:05:00+00:00",
- "desde": "2026-11-27",
- "hasta": "2026-12-06",
+ "generated_at": "2026-12-04T15:04:07+00:00",
+ "desde": "2026-12-04",
+ "hasta": "2026-12-13",
  "model": "claude-sonnet-5-5",
  "semana": [
   {
    "id": "15be0d089331f9ec",
-   "por_que": "Fedea estrena su conferencia anual sobre los retos de la economía española: una única jornada, el viernes 4, con el think tank de referencia en política económica."
+   "por_que": "Jornada de un solo día en la que Fedea, con la Fundación Ramón Areces, repasa los retos de la economía española con datos sobre la mesa."
   },
   {
-   "id": "3d10ab39b83f0b88",
-   "por_que": "Marta Peirano presenta «El truco» en OpenLAB, la conferencia más directamente centrada en tecnología y poder del programa; sesión única el sábado 28."
+   "id": "ff7692f7c36998b1",
+   "por_que": "Fedea y la Fundación Ramón Areces hacen balance de cuarenta años de macroeconomía y miran hacia delante. Mesa redonda, una sola sesión el viernes 11."
   },
   {
    "id": "52dcda8eece740fe",
-   "por_que": "Carlos Hipólito vuelve casi cuarenta años después al drama familiar de Eugene O'Neill, ahora desde el otro lado de la mesa; estreno el viernes 27."
+   "por_que": "Eugene O'Neill en una de sus obras mayores, con Carlos Hipólito retomando el papel casi cuatro décadas después. Queda poco más de un mes de funciones."
   },
   {
-   "id": "d60574b268bec07c",
-   "por_que": "El infierno son los otros: Sartre con Isabel Ordaz y Pere Ponce entre el reparto y dirección de Ainhoa Amestoy; se estrena el sábado 5."
+   "id": "d4ab6a4cd6151cc1",
+   "por_que": "Wong Kar-Wai en pantalla grande: un asesino a sueldo harto de su oficio, con la estética de neones y cámara nerviosa del director. Solo el lunes 7."
   },
   {
-   "id": "533c391a8a8aac41",
-   "por_que": "Las arpilleras de Manolo Millares y las telas metálicas de Manuel Rivera, dos pilares de El Paso, junto a la escultura de Susana Solano; último día el domingo 29."
+   "id": "5a7e2c8338581131",
+   "por_que": "Retrato del músico Leon Guallart en una gira por 40 espacios de la arquitectura del siglo XX. Pase especial en Cineteca, solo el martes 8."
   },
   {
-   "id": "b859135911687050",
-   "por_que": "Pawel Pawlikowski, el director de Ida y Cold War, retrata a Thomas Mann y a su hija Erika, con Sandra Hüller; pase único en V.O. el jueves 3."
+   "id": "13cbef9f249f4c7c",
+   "por_que": "Fotografía de Minor White, del archivo que conserva la Universidad de Princeton. Cierra el 10 de enero, así que quedan pocas semanas."
   },
   {
-   "id": "dfa189d64934b441",
-   "por_que": "Radu Jude reescribe la novela de Mirbeau que ya adaptaron Renoir y Buñuel; solo un pase en Márgenes, el viernes 27."
+   "id": "bda76c3cc43b725d",
+   "por_que": "Miss Caffeina toca Detroit entero para celebrar los diez años del disco. Una única noche, el sábado 12."
   },
   {
-   "id": "f8c98b6838bc2652",
-   "por_que": "Pablo Und Destruktion presenta Trovadoro, su nuevo sello, con Álvaro Lacalle y Tarik Rahim en el ciclo Mazo; noche única el viernes 27."
+   "id": "c8c60050ed3ea1c6",
+   "por_que": "Capra y la Depresión en un Hollywood anterior al código de censura, presentado por Pablo Echart. Dos pases, el viernes 11 y el sábado 12."
   }
  ],
  "ninos": [
   {
+   "id": "7fddb9452930a1fe",
+   "por_que": "Animación en familia dentro de Animario: Cleo, de trece años, se adentra en la selva a rescatar a su hermano. Un solo pase, el sábado 12."
+  },
+  {
    "id": "3d7e119f5838d544",
-   "por_que": "Kenny Scharf, compañero de Keith Haring en el East Village de los ochenta, llena las salas de personajes de dibujos animados y colores fluorescentes."
+   "por_que": "Kenny Scharf pinta con colores chillones y personajes de dibujo animado, y llena salas de instalaciones desbordantes. Hay tiempo hasta el 17 de enero."
   },
   {
    "id": "f47787829bfeb484",
-   "por_que": "Cruz Novillo diseñó los logotipos de Correos o Renfe: formas simples y colores planos que pueden reconocer por la calle y luego dibujar en casa."
-  },
-  {
-   "id": "a4a324c3574f5851",
-   "por_que": "Jessica Stockholder monta instalaciones grandes con objetos cotidianos, plásticos y color a manotazos; se recorre en un rato y entra por los ojos."
+   "por_que": "Cruz Novillo es el diseñador de logotipos y marcas que ven a diario sin saberlo. Líneas, formas y color en CentroCentro hasta el 24 de enero."
   }
  ]
 }
